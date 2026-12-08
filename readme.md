@@ -20,18 +20,6 @@
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white) ![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
-
-<br/>
-
-<h3>📊 Estatísticas do GitHub</h3>
-
-<div align="center">
-<br/>
-<a href="https://github.com/sbranaw"><img height="165" src="https://github-readme-stats.vercel.app/api?username=sbranaw&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" /></a> <a href="https://github.com/sbranaw"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sbranaw&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" /></a>
-<br/>
-</div>
-
-
 <br/>
 
 <h3>🎯 O que eu busco</h3>
